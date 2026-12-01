@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
-import CadastrarLivros from './components/Chamado/CadastrarChamado';
-import AlterarLivro from './components/livro/AlterarChamado';
+import CadastrarLivros from './components/CadastrarChamado';
+import AlterarLivro from './components/AlterarChamado';
 
 function App()
 {
@@ -11,17 +11,16 @@ function App()
                 <nav>
                     <ul>
                         <li>
-                            <Link to="/">Lista de Livros</Link>
+                            <Link to="/">Cadastro de Chamado</Link>
                         </li>
                         <li>
-                            <Link to="/livro/cadastro">Cadastro de Livro</Link>
+                            <Link to="/chamado/cadastro">Cadastro de Chamado</Link>
                         </li>
                     </ul>
                 </nav>
                 <Routes>
-                    <Route path="/" element={<ListarLivros />} />
-                    <Route path="/livro/cadastro" element={<CadastrarLivros />} />
-                    <Route path="/livro/alterar/:id" element={<AlterarLivro />} />
+                    <Route path="/chamado/cadastro" element={<CadastrarChamado />} />
+                    <Route path="/chamado/alterar/:id" element={<AlterarChamado />} />
                 </Routes>
             </div>
         </BrowserRouter>
